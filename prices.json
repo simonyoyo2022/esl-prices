@@ -23,12 +23,12 @@
     "ytd": -41.5,
     "is_live": true
   },
-  "updated": "2026/12/02",
-  "updated_ts": "2026-12-02T22:34:10.801398+08:00",
+  "updated": "2026/12/03",
+  "updated_ts": "2026-12-03T15:57:49.044482+08:00",
   "vusion": {
-    "current": 142.5,
-    "prev": 143.5,
-    "chg": -0.7,
+    "current": 143.5,
+    "prev": 145.3,
+    "chg": -1.24,
     "currency": "EUR",
     "h52": 278.0,
     "l52": 108.5,
@@ -38,9 +38,9 @@
     "is_live": true
   },
   "pricer": {
-    "current": 5.75,
-    "prev": 5.72,
-    "chg": 0.52,
+    "current": 5.72,
+    "prev": 5.74,
+    "chg": -0.35,
     "currency": "SEK",
     "h52": 9.92,
     "l52": 2.91,
