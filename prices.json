@@ -1,8 +1,8 @@
 {
   "solum": {
-    "current": 10330.0,
-    "prev": 10340.0,
-    "chg": -0.1,
+    "current": 10170.0,
+    "prev": 10330.0,
+    "chg": -1.55,
     "currency": "KRW",
     "h52": 20750,
     "l52": 13870,
@@ -12,9 +12,9 @@
     "is_live": true
   },
   "eink": {
-    "current": 137.5,
-    "prev": 135.0,
-    "chg": 1.85,
+    "current": 134.0,
+    "prev": 137.5,
+    "chg": -2.55,
     "currency": "TWD",
     "h52": 312.0,
     "l52": 164.5,
