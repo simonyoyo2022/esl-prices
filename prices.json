@@ -24,7 +24,7 @@
     "is_live": true
   },
   "updated": "2026/12/16",
-  "updated_ts": "2026-12-16T10:30:02.906448+08:00",
+  "updated_ts": "2026-12-16T16:07:24.015829+08:00",
   "vusion": {
     "current": 143.0,
     "prev": 143.9,
@@ -38,9 +38,9 @@
     "is_live": true
   },
   "pricer": {
-    "current": 5.92,
-    "prev": 5.89,
-    "chg": 0.51,
+    "current": 5.89,
+    "prev": 5.92,
+    "chg": -0.51,
     "currency": "SEK",
     "h52": 9.92,
     "l52": 2.91,
