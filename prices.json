@@ -25,19 +25,19 @@
     "ytd": -31.59,
     "is_live": true
   },
-  "updated": "2026/12/18",
-  "updated_ts": "2026-12-18T21:08:15.759266+08:00",
+  "updated": "2026/12/19",
+  "updated_ts": "2026-12-19T05:16:02.131696+08:00",
   "vusion": {
-    "current": 164.1,
+    "current": 166.5,
     "prev": 153.5,
-    "chg": 6.91,
+    "chg": 8.47,
     "currency": "EUR",
     "date": "2026-12-18",
     "h52": 212.4,
     "l52": 99.95,
     "target": 223.13,
     "rating": "強力買入",
-    "ytd": -21.48,
+    "ytd": -20.33,
     "is_live": true
   },
   "pricer": {
