@@ -13,16 +13,16 @@
     "is_live": true
   },
   "eink": {
-    "current": 147.0,
-    "prev": 150.0,
-    "chg": -2.0,
+    "current": 149.5,
+    "prev": 147.0,
+    "chg": 1.7,
     "currency": "TWD",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "h52": 251.0,
     "l52": 116.5,
     "target": 266.83,
     "rating": "買入",
-    "ytd": -26.87,
+    "ytd": -25.62,
     "is_live": true
   },
   "updated": "2027/01/01",
